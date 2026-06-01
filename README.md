@@ -39,12 +39,13 @@ The repository is structured following a strict Top-Down design methodology:
  ┣ 📂 Hardware & Interface    # VGA Controller, Clock Divider, PS/2 Keyboard, Debouncers
  ┣ 📜 Game_Console_Top.v      # Top-level module with RGB Multiplexer
  ┗ 📜 Project.qpf             # Quartus II Project File
+```
 
 ## 🚀 How to Run
 
 1. Clone this repository to your local machine.
-2. Open `Project.qpf` using **Altera Quartus II** (v13.0 or later recommended).
-3. Ensure the Pin Assignments match the DE2-115 board specification.
+2. Open `Project.qpf` using **Altera Quartus II** (v13.0sp1 or later recommended).
+3. Ensure the Pin Assignments match the DE2 board specification.
 4. Compile the project completely (`Ctrl + L`).
 5. Program the generated `.sof` file onto the FPGA using the USB-Blaster.
 6. Connect a VGA monitor and a PS/2 keyboard to start playing!
