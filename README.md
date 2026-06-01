@@ -12,7 +12,7 @@ An 8-in-1 retro arcade game console completely designed from scratch using **Ver
 ## ✨ Key Hardware Features
 
 * **Zero-RAM On-the-fly Rendering:** 100% of the graphics are rendered using pure combinational logic (without any M9K Block RAM frame buffers), achieving absolute zero-latency and 60 FPS.
-* **8 Independent Game Engines:** Includes *Pong, Snake, Space Invaders, Frogger, Flappy Bird, Dino, Breakout, and TicTacToe*.
+* **7 Independent Game Engines:** Includes *Pong, Snake, Space Invaders, Frogger, Flappy Bird, Dino, Breakout*.
 * **Master FSM Control:** A robust Moore state machine that manages game states (Menu, Start, Countdown, Play, Pause, Game Over) and prevents race conditions during reset cycles.
 * **Hardware Math Accelerators:** * Custom 10-bit **LFSR** (Linear Feedback Shift Register) for hardware pseudo-random number generation.
     * **Double Dabble** (Shift-and-Add-3) algorithm for single-clock-cycle Binary to BCD conversion.
