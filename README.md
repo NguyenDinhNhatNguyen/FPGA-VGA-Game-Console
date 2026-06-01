@@ -5,9 +5,13 @@
 ![Board](https://img.shields.io/badge/Board-Terasic_DE2-green.svg)
 ![Status](https://img.shields.io/badge/Status-Completed-success.svg)
 
-A 7-in-1 retro arcade game console completely designed from scratch using **Verilog HDL** and synthesized on the **Altera DE2 FPGA** board. The system features a Master Finite State Machine (FSM), real-time VGA output, and hardware-debounced peripheral inputs.
+An impressive 7-in-1 retro arcade game console completely designed from scratch using **Verilog HDL** and synthesized on the **Altera DE2-115 FPGA** board. The system features a Master Finite State Machine (FSM), real-time VGA output, and hardware-debounced peripheral inputs.
 
 ---
+
+## 📁 Demo & Full Documentation
+
+* **🎥 Video Demo & 📄 Full Report:** [👉 Access Google Drive Here](https://drive.google.com/drive/folders/1o_8u_0yBG7w0hj5edY3h8tu_Xamy6tRX?usp=drive_link)
 
 ## ✨ Key Hardware Features
 
