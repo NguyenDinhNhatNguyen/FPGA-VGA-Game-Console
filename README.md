@@ -1,8 +1,8 @@
 # 🕹️ FPGA Multi-Game Arcade Console via VGA
 
-![FPGA](https://img.shields.io/badge/Platform-Altera_Cyclone_IV-blue.svg)
+![FPGA](https://img.shields.io/badge/Platform-Altera_Cyclone_II-blue.svg)
 ![Language](https://img.shields.io/badge/Language-Verilog_HDL-orange.svg)
-![Board](https://img.shields.io/badge/Board-Terasic_DE2--115-green.svg)
+![Board](https://img.shields.io/badge/Board-Terasic_DE2-green.svg)
 ![Status](https://img.shields.io/badge/Status-Completed-success.svg)
 
 An 8-in-1 retro arcade game console completely designed from scratch using **Verilog HDL** and synthesized on the **Altera DE2-115 FPGA** board. The system features a Master Finite State Machine (FSM), real-time VGA output, and hardware-debounced peripheral inputs.
