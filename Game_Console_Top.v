@@ -421,9 +421,18 @@ module Game_Console_Top(
     // ==========================================
     // 6. GIAO DIỆN & UI ĐẾM NGƯỢC, CHỮ NHẤP NHÁY
     // ==========================================
-    menu_display m_ui (.x_pos(x), .y_pos(y), .video_on(v_on), .game_select(sel_game), .R(mr), .G(mg), .B(mb));
+    menu_display m_ui (
+        .x_pos(x), 
+		  .y_pos(y), 
+		  .video_on(v_on), 
+		  .game_select(sel_game),
+		  .R(mr), 
+		  .G(mg), 
+		  .B(mb)
+    );
     
     wire num_on;
+	 
     vga_number cdown_num (
         .x_pos(x), 
 		  .y_pos(y), 
@@ -436,7 +445,8 @@ module Game_Console_Top(
     wire [9:0] tr, tg, tb; 
 	 wire t_on;
     reg [24:0] blink_cnt; 
-	 always @(posedge clk_25) blink_cnt <= blink_cnt + 1;
+	 always @(posedge clk_25) 
+		   blink_cnt <= blink_cnt + 1;
 	 
     UI_Text_Renderer ui_inst (
         .x(x), 

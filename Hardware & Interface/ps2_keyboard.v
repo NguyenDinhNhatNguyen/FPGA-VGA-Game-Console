@@ -19,7 +19,10 @@ module ps2_keyboard(
     reg ready, f0, s0, s1;
 
     // Bắt sườn xuống của xung nhịp bàn phím
-    always @(posedge clk_25MHz) begin s0 <= PS2_CLK; s1 <= s0; end
+    always @(posedge clk_25MHz) begin 
+        s0 <= PS2_CLK; 
+        s1 <= s0; 
+	 end
     wire fall = (s1 && !s0);
 
     // Đọc dữ liệu 11-bit từ bàn phím
