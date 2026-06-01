@@ -31,7 +31,32 @@ The repository is structured following a strict Top-Down design methodology:
 ```text
 📦 FPGA-VGA-Game-Console
  ┣ 📂 Core & FSM              # Master state machine, Binary-to-BCD, Text renderers
- ┣ 📂 Game Engines            # Logic (Sequential) and Display (Combinational) for 8 games
+ ┣ 📂 Game Engines            # Logic (Sequential) and Display (Combinational) for 7 games
  ┣ 📂 Hardware & Interface    # VGA Controller, Clock Divider, PS/2 Keyboard, Debouncers
  ┣ 📜 Game_Console_Top.v      # Top-level module with RGB Multiplexer
  ┗ 📜 Project.qpf             # Quartus II Project File
+
+## 🚀 How to Run
+
+1. Clone this repository to your local machine.
+2. Open `Project.qpf` using **Altera Quartus II** (v13.0 or later recommended).
+3. Ensure the Pin Assignments match the DE2-115 board specification.
+4. Compile the project completely (`Ctrl + L`).
+5. Program the generated `.sof` file onto the FPGA using the USB-Blaster.
+6. Connect a VGA monitor and a PS/2 keyboard to start playing!
+
+## 📊 Resource Utilization
+
+The architecture is highly optimized, demonstrating efficient logic sharing and hardware multiplexing without memory overhead:
+
+* **Logic Elements (LEs):** ~15,454 / 114,480 (13.5%)
+* **Total Registers:** ~2,378 (2%)
+* **Embedded Memory (M9K):** **0 bits (0%)**
+* **Max Frequency (Fmax):** 58.46 MHz (Safely covers the 25.175 MHz VGA Pixel Clock timing constraint)
+
+## 👥 Authors
+
+* **Nguyễn Đình Nhật Nguyên**
+* **Trịnh Long Nhật**
+
+*Developed as the final project for the Digital System Design with HDL course.*
