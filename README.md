@@ -5,7 +5,7 @@
 ![Board](https://img.shields.io/badge/Board-Terasic_DE2-green.svg)
 ![Status](https://img.shields.io/badge/Status-Completed-success.svg)
 
-An 8-in-1 retro arcade game console completely designed from scratch using **Verilog HDL** and synthesized on the **Altera DE2-115 FPGA** board. The system features a Master Finite State Machine (FSM), real-time VGA output, and hardware-debounced peripheral inputs.
+A 7-in-1 retro arcade game console completely designed from scratch using **Verilog HDL** and synthesized on the **Altera DE2 FPGA** board. The system features a Master Finite State Machine (FSM), real-time VGA output, and hardware-debounced peripheral inputs.
 
 ---
 
@@ -15,12 +15,12 @@ An 8-in-1 retro arcade game console completely designed from scratch using **Ver
 * **7 Independent Game Engines:** Includes *Pong, Snake, Space Invaders, Frogger, Flappy Bird, Dino, Breakout*.
 * **Master FSM Control:** A robust Moore state machine that manages game states (Menu, Start, Countdown, Play, Pause, Game Over) and prevents race conditions during reset cycles.
 * **Hardware Math Accelerators:** * Custom 10-bit **LFSR** (Linear Feedback Shift Register) for hardware pseudo-random number generation.
-    * **Double Dabble** (Shift-and-Add-3) algorithm for single-clock-cycle Binary to BCD conversion.
+* **Double Dabble** (Shift-and-Add-3) algorithm for single-clock-cycle Binary to BCD conversion.
 * **Debounced I/O:** Custom edge detectors and digital low-pass filters for mechanical push buttons and PS/2 keyboard protocols.
 
 ## 🛠️ Hardware Requirements
 
-* **FPGA Board:** Terasic DE2-115 (Altera Cyclone IV E `EP4CE115F29C7N`)
+* **FPGA Board:** Terasic DE2 (Altera Cyclone II `EP2C35F672C6`)
 * **Display:** Monitor with VGA Analog Input (640x480 @ 60Hz supported)
 * **Input:** PS/2 Keyboard & On-board Push Buttons/Switches
 
@@ -49,8 +49,8 @@ The repository is structured following a strict Top-Down design methodology:
 
 The architecture is highly optimized, demonstrating efficient logic sharing and hardware multiplexing without memory overhead:
 
-* **Logic Elements (LEs):** ~15,454 / 114,480 (13.5%)
-* **Total Registers:** ~2,378 (2%)
+* **Logic Elements (LEs):** 15,454 / 114,480 (13.5%)
+* **Total Registers:** 2,378 (2%)
 * **Embedded Memory (M9K):** **0 bits (0%)**
 * **Max Frequency (Fmax):** 58.46 MHz (Safely covers the 25.175 MHz VGA Pixel Clock timing constraint)
 
