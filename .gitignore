@@ -1,0 +1,53 @@
+# ==========================================
+# QUARTUS II - FPGA IGNORE LIST
+# ==========================================
+
+# 1. Thư mục chứa Database và file dịch rác của Quartus
+db/
+incremental_db/
+greybox_tmp/
+timing/
+
+# 2. Thư mục chứa kết quả Output (Trừ khi bạn muốn giữ lại file nạp .sof)
+output_files/
+
+# Nếu muốn giữ lại file nạp .sof trên GitHub để ai tải về cũng nạp được ngay thì bỏ comment dòng dưới:
+# !output_files/*.sof
+
+# 3. File thiết lập không gian làm việc (của riêng từng máy cá nhân)
+*.qws
+
+# 4. Các file Báo cáo (Reports) và Log sinh ra khi Compile
+*.rpt
+*.smsg
+*.qmsg
+*.summary
+*.done
+*.jdi
+*.pin
+*.cdf
+
+# 5. Các file Backup do Quartus tự sinh ra
+*.bak
+*.bak[0-9]*
+
+# ==========================================
+# MODELSIM - SIMULATION IGNORE LIST
+# ==========================================
+
+# Thư mục và file sinh ra trong quá trình mô phỏng
+simulation/
+*.vo
+*.sft
+*.sdo
+transcript
+vsim.wlf
+modelsim.ini
+
+# ==========================================
+# HỆ ĐIỀU HÀNH & FILE ẨN
+# ==========================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
