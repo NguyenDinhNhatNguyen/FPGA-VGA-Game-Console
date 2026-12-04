@@ -1,6 +1,6 @@
 # FPGA VGA Game Console
 
-Final project for Digital System Design with HDL. Seven small arcade games written in Verilog for the Terasic DE2 board (Cyclone II EP2C35F672C6), shown on a VGA monitor at 640 x 480, 60 Hz, and played with the board's push buttons or a PS/2 keyboard.
+Course project for Digital System Design with HDL (CE213), University of Information Technology (UIT), VNU-HCM. Seven small arcade games written in Verilog for the Terasic DE2 board (Cyclone II EP2C35F672C6), shown on a VGA monitor at 640 x 480, 60 Hz, and played with the board's push buttons or a PS/2 keyboard.
 
 Video demo and full report: [Google Drive](https://drive.google.com/drive/folders/1o_8u_0yBG7w0hj5edY3h8tu_Xamy6tRX?usp=drive_link)
 
